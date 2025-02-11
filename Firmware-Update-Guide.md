@@ -21,13 +21,13 @@ These are the required first steps to update firmware automatically or manually.
 
    ![DAQiFi Automatic Firmware Update Begin](https://github.com/user-attachments/assets/83faee01-aea1-4cdf-a86a-97663fc62eb6)
 
-5. The firmware update should start and take approximately 45s to complete.  During this time, the device will reboot in bootloader mode with the blue LED solid and the white LED flashing at 1 Hz.  When complete, the device will reboot and the white LED will remain solid.
-6. Next, if necessary, the WiFi module's firmware will be updated.  This process should take another 60s.
+5. The firmware update should start and take approximately 45s to complete.  During this time, the device will reboot into bootloader mode with the blue LED solid and the white LED flashing at 1 Hz.  When complete, the device will reboot and the white LED will remain solid.
+6. Next, if necessary, the WiFi module's firmware will be updated.  This process should take another ~90s.
 7. Please be patient during the update as the progress bars might appear to stall.  Rest assured knowing the update is still processing!  When finished, the desktop application will provide a notification as shown below:
 
    ![image](https://github.com/user-attachments/assets/a58e1d86-701e-4625-b267-180383483959)
 
-8. **Once the process is complete, disconnect the USB cable from the device for 10s.  The white LED should extinguish.  Reconnect the USB cable and the device should be ready to connect with the new firmware.**
+8. Once the process is complete, the device will restart.  Power the device on with the button or by connecting the software to the device via the USB connection tab.
 
 ## Manual Firmware Update
 A manual firmware update feature is also provided as a means to flash a different version of the firmware for debugging or custom applications.
